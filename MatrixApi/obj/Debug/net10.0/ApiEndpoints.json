@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "MatrixApi.Controllers.MatrixController",
+    "Method": "CalculateDiagonals",
+    "RelativePath": "api/v1/matrix/diagonals",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MatrixApi.Controllers.MatrixRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
