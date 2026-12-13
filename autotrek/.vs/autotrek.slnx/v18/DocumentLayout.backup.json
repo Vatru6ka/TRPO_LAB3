@@ -1,0 +1,236 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|c:\\mitso\\\u0442\u0440\u043F\u043E\\lab4\\autotrek\\autotrek\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|solutionrelative:autotrek\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|c:\\mitso\\\u0442\u0440\u043F\u043E\\lab4\\autotrek\\autotrek\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|solutionrelative:autotrek\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|c:\\mitso\\\u0442\u0440\u043F\u043E\\lab4\\autotrek\\autotrek\\controllers\\accountandvehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|solutionrelative:autotrek\\controllers\\accountandvehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|c:\\mitso\\\u0442\u0440\u043F\u043E\\lab4\\autotrek\\autotrek\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|solutionrelative:autotrek\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|c:\\mitso\\\u0442\u0440\u043F\u043E\\lab4\\autotrek\\autotrek\\services\\hourlytelemetryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|solutionrelative:autotrek\\services\\hourlytelemetryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|c:\\mitso\\\u0442\u0440\u043F\u043E\\lab4\\autotrek\\autotrek\\middleware\\forbiddenmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|solutionrelative:autotrek\\middleware\\forbiddenmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|c:\\mitso\\\u0442\u0440\u043F\u043E\\lab4\\autotrek\\autotrek\\middleware\\ratelimitmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|solutionrelative:autotrek\\middleware\\ratelimitmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|c:\\mitso\\\u0442\u0440\u043F\u043E\\lab4\\autotrek\\autotrek\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|solutionrelative:autotrek\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|c:\\mitso\\\u0442\u0440\u043F\u043E\\lab4\\autotrek\\autotrek\\models\\apicontracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|solutionrelative:autotrek\\models\\apicontracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|c:\\mitso\\\u0442\u0440\u043F\u043E\\lab4\\autotrek\\autotrek\\models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|solutionrelative:autotrek\\models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|c:\\mitso\\\u0442\u0440\u043F\u043E\\lab4\\autotrek\\autotrek\\autotrek.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|solutionrelative:autotrek\\autotrek.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|c:\\mitso\\\u0442\u0440\u043F\u043E\\lab4\\autotrek\\autotrek\\autotrek.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{B0D3038B-C1BD-4045-BA6B-3862FE4696B4}|autotrek\\autotrek.csproj|solutionrelative:autotrek\\autotrek.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ForbiddenMiddleware.cs",
+              "DocumentMoniker": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Middleware\\ForbiddenMiddleware.cs",
+              "RelativeDocumentMoniker": "autotrek\\Middleware\\ForbiddenMiddleware.cs",
+              "ToolTip": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Middleware\\ForbiddenMiddleware.cs",
+              "RelativeToolTip": "autotrek\\Middleware\\ForbiddenMiddleware.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T23:12:20.465Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HourlyTelemetryService.cs",
+              "DocumentMoniker": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Services\\HourlyTelemetryService.cs",
+              "RelativeDocumentMoniker": "autotrek\\Services\\HourlyTelemetryService.cs",
+              "ToolTip": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Services\\HourlyTelemetryService.cs",
+              "RelativeToolTip": "autotrek\\Services\\HourlyTelemetryService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T23:15:34.476Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "autotrek\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "autotrek\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAuwLsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T23:13:50.511Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountAndVehiclesController.cs",
+              "DocumentMoniker": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Controllers\\AccountAndVehiclesController.cs",
+              "RelativeDocumentMoniker": "autotrek\\Controllers\\AccountAndVehiclesController.cs",
+              "ToolTip": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Controllers\\AccountAndVehiclesController.cs",
+              "RelativeToolTip": "autotrek\\Controllers\\AccountAndVehiclesController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAqwFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T23:14:39.498Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Program.cs",
+              "RelativeDocumentMoniker": "autotrek\\Program.cs",
+              "ToolTip": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Program.cs",
+              "RelativeToolTip": "autotrek\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T22:40:12.831Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\appsettings.json",
+              "RelativeDocumentMoniker": "autotrek\\appsettings.json",
+              "ToolTip": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\appsettings.json",
+              "RelativeToolTip": "autotrek\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-12T22:40:22.102Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RateLimitMiddleware.cs",
+              "DocumentMoniker": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Middleware\\RateLimitMiddleware.cs",
+              "RelativeDocumentMoniker": "autotrek\\Middleware\\RateLimitMiddleware.cs",
+              "ToolTip": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Middleware\\RateLimitMiddleware.cs",
+              "RelativeToolTip": "autotrek\\Middleware\\RateLimitMiddleware.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA8wCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T23:11:54.7Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "autotrek\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "autotrek\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T22:54:27.096Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApiContracts.cs",
+              "DocumentMoniker": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Models\\ApiContracts.cs",
+              "RelativeDocumentMoniker": "autotrek\\Models\\ApiContracts.cs",
+              "ToolTip": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Models\\ApiContracts.cs",
+              "RelativeToolTip": "autotrek\\Models\\ApiContracts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T23:11:01.232Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Entities.cs",
+              "DocumentMoniker": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Models\\Entities.cs",
+              "RelativeDocumentMoniker": "autotrek\\Models\\Entities.cs",
+              "ToolTip": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\Models\\Entities.cs",
+              "RelativeToolTip": "autotrek\\Models\\Entities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T22:46:20.02Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "autotrek",
+              "DocumentMoniker": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\autotrek.csproj",
+              "RelativeDocumentMoniker": "autotrek\\autotrek.csproj",
+              "ToolTip": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\autotrek.csproj",
+              "RelativeToolTip": "autotrek\\autotrek.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-12T23:29:32.809Z",
+              "EditorCaption": "",
+              "OwnerCaption": "autotrek"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "autotrek.http",
+              "DocumentMoniker": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\autotrek.http",
+              "RelativeDocumentMoniker": "autotrek\\autotrek.http",
+              "ToolTip": "C:\\MITSO\\\u0422\u0420\u041F\u041E\\lab4\\autotrek\\autotrek\\autotrek.http",
+              "RelativeToolTip": "autotrek\\autotrek.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-12-12T22:40:17.588Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

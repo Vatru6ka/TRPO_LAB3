@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>autotrek</name>
+    </assembly>
+    <members>
+        <member name="M:autotrek.Controllers.AccountAndVehiclesController.GetAccount(System.Nullable{System.Guid})">
+            <summary>6. Данные своей учётной записи.</summary>
+        </member>
+        <member name="M:autotrek.Controllers.AccountAndVehiclesController.GetVehicles(System.Nullable{System.Guid})">
+            <summary>7. Список транспортных средств (с учётом роли и предупреждений).</summary>
+        </member>
+        <member name="M:autotrek.Controllers.AuthController.Register(autotrek.Models.RegisterRequest)">
+            <summary>1. Регистрация нового пользователя.</summary>
+        </member>
+        <member name="M:autotrek.Controllers.AuthController.ConfirmEmail(autotrek.Models.ConfirmEmailRequest)">
+            <summary>2. Подтверждение email.</summary>
+        </member>
+        <member name="M:autotrek.Controllers.AuthController.Login(autotrek.Models.LoginRequest)">
+            <summary>3. Авторизация.</summary>
+        </member>
+        <member name="M:autotrek.Controllers.AuthController.PasswordReset(autotrek.Models.PasswordResetRequest)">
+            <summary>4. Восстановление пароля.</summary>
+        </member>
+        <member name="M:autotrek.Controllers.AuthController.Logout(System.Nullable{System.Guid})">
+            <summary>5. Выход из учётной записи.</summary>
+        </member>
+        <member name="T:Program">
+            <summary>
+            Auto-generated public partial Program class for top-level statement apps.
+            </summary>
+        </member>
+    </members>
+</doc>
