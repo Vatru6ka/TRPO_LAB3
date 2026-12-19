@@ -1,6 +1,92 @@
-@autotrek_HostAddress = http://localhost:5048
+@host = http://localhost:5048/api/v1
+@admin = 11111111-1111-4111-8111-111111111101
+@operator1 = 22222222-2222-4222-8222-222222222201
+@petrov = 33333333-3333-4333-8333-333333333301
+@camry = 44444444-4444-4444-8444-444444444401
+@camryRecord = 66666666-6666-4666-8666-666666666602
 
-GET {{autotrek_HostAddress}}/weatherforecast/
-Accept: application/json
+### 3. Вход Оператора (admin уже вошёл по тестовым данным)
+POST {{host}}/auth/login
+Content-Type: application/json
 
-###
+{ "email": "operator1@autotrack.example", "password": "User12345!" }
+
+### 7. Список ТС (Оператор видит ownerId)
+GET {{host}}/vehicles
+X-User-Id: {{operator1}}
+
+### 8. Демо-ТС (без заголовка)
+GET {{host}}/public/demo
+
+### 9. Создание ТС (Администратор)
+POST {{host}}/vehicles
+X-User-Id: {{admin}}
+Content-Type: application/json
+
+{
+  "plateNumber": "2345 AA-7",
+  "brand": "Kia",
+  "model": "Rio",
+  "ownerId": "{{petrov}}",
+  "operatorId": "{{operator1}}",
+  "criticalFuelPercent": 20,
+  "nextServiceMileageKm": 15000
+}
+
+### 10. Редактирование ТС (Администратор)
+PATCH {{host}}/vehicles/{{camry}}
+X-User-Id: {{admin}}
+Content-Type: application/json
+
+{ "criticalFuelPercent": 25, "nextServiceMileageKm": 65000 }
+
+### 11. Удаление ТС (подставьте id из ответа п. 9)
+DELETE {{host}}/vehicles/00000000-0000-0000-0000-000000000000
+X-User-Id: {{admin}}
+
+### 12. История ТО
+GET {{host}}/vehicles/{{camry}}/maintenance
+X-User-Id: {{operator1}}
+
+### 13. Новая запись о ТО
+POST {{host}}/vehicles/{{camry}}/maintenance
+X-User-Id: {{operator1}}
+Content-Type: application/json
+
+{ "serviceDate": "2025-12-02", "mileageKm": 50000, "description": "Замена масла, проверка тормозной системы" }
+
+### 14. Редактирование записи о ТО
+PATCH {{host}}/vehicles/{{camry}}/maintenance/{{camryRecord}}
+X-User-Id: {{operator1}}
+Content-Type: application/json
+
+{ "description": "Замена масла и тормозных колодок" }
+
+### 15. Удаление записи о ТО
+DELETE {{host}}/vehicles/{{camry}}/maintenance/{{camryRecord}}
+X-User-Id: {{operator1}}
+
+### 16. Оператор редактирует профиль Петрова
+PATCH {{host}}/users/{{petrov}}
+X-User-Id: {{operator1}}
+Content-Type: application/json
+
+{ "email": "petrov.ps@autotrack.example", "phone": "+375291112244", "fullName": "Петров Пётр Сергеевич" }
+
+### 17. Список Операторов
+GET {{host}}/operators
+X-User-Id: {{admin}}
+
+### 18. Создание Оператора
+POST {{host}}/operators
+X-User-Id: {{admin}}
+Content-Type: application/json
+
+{ "email": "operator3@autotrack.example", "password": "User12345!", "fullName": "Иванов Иван Олегович", "phone": "+375291000003" }
+
+### 19. Блокировка Оператора
+PATCH {{host}}/operators/{{operator1}}
+X-User-Id: {{admin}}
+Content-Type: application/json
+
+{ "isBlocked": true }

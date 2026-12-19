@@ -1,5 +1,6 @@
 ﻿using autotrek.Data;
 using autotrek.Models;
+using autotrek.Services;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
@@ -59,27 +60,28 @@ public class AccountAndVehiclesController : ControllerBase
             _ => query.Where(_ => false)
         };
 
-        var vehicles = await query.ToListAsync();
+        var vehicles = await query.OrderBy(v => v.PlateNumber).ToListAsync();
+
+        // ownerId отдаётся только Оператору и Администратору (нужен для метода 16).
+        var includeOwner = acc.Role is "OPERATOR" or "ADMIN";
 
         var data = vehicles.Select(v =>
         {
-            string serviceStatus =
-                v.MileageKm >= v.NextServiceMileageKm ? "OVERDUE" :
-                v.MileageKm >= v.NextServiceMileageKm - 500 ? "SOON" : "OK";
-
-            return new
+            var item = new Dictionary<string, object?>
             {
-                id = v.Id,
-                plateNumber = v.PlateNumber,
-                brand = v.Brand,
-                model = v.Model,
-                fuelLevelPercent = v.FuelLevelPercent,
-                mileageKm = v.MileageKm,
-                fuelWarning = v.FuelLevelPercent <= v.CriticalFuelPercent,
-                serviceStatus,
-                updatedAt = v.LastTelemetryAt?.ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ")
+                ["id"] = v.Id,
+                ["plateNumber"] = v.PlateNumber,
+                ["brand"] = v.Brand,
+                ["model"] = v.Model,
+                ["fuelLevelPercent"] = (int)v.FuelLevelPercent,
+                ["mileageKm"] = v.MileageKm,
+                ["fuelWarning"] = VehicleWarnings.FuelWarning(v.FuelLevelPercent, v.CriticalFuelPercent),
+                ["serviceStatus"] = VehicleWarnings.ServiceStatus(v.MileageKm, v.NextServiceMileageKm),
+                ["updatedAt"] = v.LastTelemetryAt?.ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ")
             };
-        });
+            if (includeOwner) item["ownerId"] = v.OwnerId;
+            return item;
+        }).ToList();
 
         return Ok(new ApiSuccess<object>(data));
     }
